@@ -78,6 +78,9 @@ Underkända meningar (och varför):
   manuella åtgärder i GSC; lägg inte till fler.
 
 ## Status
+- 2026-11-27: GSC-verifieringsfil `public/google75e8f1faab43983c.html` (Alex). Färdiga bildfiler ligger nu i git
+  (`public/bilder/`, `src/data/bilder.json`), så Sevalla gör inte om bilderna vid varje bygge. Ny bild = nytt filnamn.
+  Claude-appen på GitHub tappade åtkomst till repot; Alex lade till det igen.
 - 2026-10-22 08:10: LIVE på markishelsingborg.se (primär domän, SSL, index, canonical, sitemap-index, 404, 301 kontrollerade).
   Hero: fotot heltäckande bakgrund med mörkt petrolfilter, text och formulär ovanpå (Alex: bilderna syntes knappt).
   Kvar: GA4-mät-id, markisolett-foto, DKIM för domänen.
