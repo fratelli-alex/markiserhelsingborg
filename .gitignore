@@ -7,6 +7,3 @@ dist/
 # Underkända bilder sparas bara lokalt
 drafts/bilder/ej-godkanda/
 
-# Genereras av bygget
-public/bilder/
-src/data/bilder.json

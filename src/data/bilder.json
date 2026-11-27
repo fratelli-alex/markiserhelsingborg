@@ -1,0 +1,962 @@
+{
+ "agare-mikael-lundgren-2": {
+  "bredd": 1148,
+  "hojd": 1510,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 842,
+    "avif": 13727,
+    "webp": 17714
+   },
+   {
+    "bredd": 780,
+    "hojd": 1026,
+    "avif": 18528,
+    "webp": 25736
+   },
+   {
+    "bredd": 1148,
+    "hojd": 1510,
+    "avif": 37319,
+    "webp": 49990
+   }
+  ]
+ },
+ "agare-roy-ridderberg": {
+  "bredd": 693,
+  "hojd": 777,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 718,
+    "avif": 9327,
+    "webp": 11584
+   },
+   {
+    "bredd": 693,
+    "hojd": 777,
+    "avif": 10633,
+    "webp": 13842
+   }
+  ]
+ },
+ "balkongmarkis-flerbostadshus": {
+  "bredd": 1920,
+  "hojd": 1440,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 480,
+    "avif": 29267,
+    "webp": 52468
+   },
+   {
+    "bredd": 780,
+    "hojd": 585,
+    "avif": 45854,
+    "webp": 80768
+   },
+   {
+    "bredd": 1280,
+    "hojd": 960,
+    "avif": 95066,
+    "webp": 209902
+   },
+   {
+    "bredd": 1920,
+    "hojd": 1440,
+    "avif": 168094,
+    "webp": 449848
+   }
+  ]
+ },
+ "fonstermarkis-fallarm": {
+  "bredd": 1916,
+  "hojd": 2400,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 802,
+    "avif": 37761,
+    "webp": 63504
+   },
+   {
+    "bredd": 780,
+    "hojd": 977,
+    "avif": 52938,
+    "webp": 89494
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1603,
+    "avif": 83221,
+    "webp": 202380
+   },
+   {
+    "bredd": 1916,
+    "hojd": 2400,
+    "avif": 182083,
+    "webp": 365702
+   }
+  ]
+ },
+ "foretag-uteservering": {
+  "bredd": 1595,
+  "hojd": 2400,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 963,
+    "avif": 54805,
+    "webp": 95458
+   },
+   {
+    "bredd": 780,
+    "hojd": 1174,
+    "avif": 79601,
+    "webp": 134350
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1926,
+    "avif": 91108,
+    "webp": 302842
+   },
+   {
+    "bredd": 1595,
+    "hojd": 2400,
+    "avif": 180212,
+    "webp": 432196
+   }
+  ]
+ },
+ "guide-bandlas": {
+  "bredd": 1920,
+  "hojd": 1440,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 480,
+    "avif": 9755,
+    "webp": 13870
+   },
+   {
+    "bredd": 780,
+    "hojd": 585,
+    "avif": 14779,
+    "webp": 21594
+   },
+   {
+    "bredd": 1280,
+    "hojd": 960,
+    "avif": 37571,
+    "webp": 54334
+   },
+   {
+    "bredd": 1920,
+    "hojd": 1440,
+    "avif": 80593,
+    "webp": 113918
+   }
+  ]
+ },
+ "guide-hojd": {
+  "bredd": 1600,
+  "hojd": 1200,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 480,
+    "avif": 22721,
+    "webp": 40112
+   },
+   {
+    "bredd": 780,
+    "hojd": 585,
+    "avif": 34411,
+    "webp": 60834
+   },
+   {
+    "bredd": 1280,
+    "hojd": 960,
+    "avif": 95791,
+    "webp": 172766
+   },
+   {
+    "bredd": 1600,
+    "hojd": 1200,
+    "avif": 161236,
+    "webp": 276430
+   }
+  ]
+ },
+ "guide-motor": {
+  "bredd": 1600,
+  "hojd": 1200,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 480,
+    "avif": 27248,
+    "webp": 46026
+   },
+   {
+    "bredd": 780,
+    "hojd": 585,
+    "avif": 40171,
+    "webp": 68640
+   },
+   {
+    "bredd": 1280,
+    "hojd": 960,
+    "avif": 84049,
+    "webp": 182368
+   },
+   {
+    "bredd": 1600,
+    "hojd": 1200,
+    "avif": 170679,
+    "webp": 277090
+   }
+  ]
+ },
+ "guide-reservdelar": {
+  "bredd": 1600,
+  "hojd": 1200,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 480,
+    "avif": 24012,
+    "webp": 42842
+   },
+   {
+    "bredd": 780,
+    "hojd": 585,
+    "avif": 38257,
+    "webp": 70874
+   },
+   {
+    "bredd": 1280,
+    "hojd": 960,
+    "avif": 86356,
+    "webp": 215370
+   },
+   {
+    "bredd": 1600,
+    "hojd": 1200,
+    "avif": 187858,
+    "webp": 325642
+   }
+  ]
+ },
+ "korgmarkis-villa": {
+  "bredd": 1594,
+  "hojd": 2400,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 964,
+    "avif": 42384,
+    "webp": 72472
+   },
+   {
+    "bredd": 780,
+    "hojd": 1174,
+    "avif": 59671,
+    "webp": 99146
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1927,
+    "avif": 93536,
+    "webp": 218652
+   },
+   {
+    "bredd": 1594,
+    "hojd": 2400,
+    "avif": 162491,
+    "webp": 313362
+   }
+  ]
+ },
+ "lamellgardin": {
+  "bredd": 1614,
+  "hojd": 2400,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 952,
+    "avif": 21797,
+    "webp": 30784
+   },
+   {
+    "bredd": 780,
+    "hojd": 1160,
+    "avif": 29414,
+    "webp": 41162
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1903,
+    "avif": 62950,
+    "webp": 85918
+   },
+   {
+    "bredd": 1614,
+    "hojd": 2400,
+    "avif": 104174,
+    "webp": 134048
+   }
+  ]
+ },
+ "pergola-foretag-fasad": {
+  "bredd": 1512,
+  "hojd": 2016,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 853,
+    "avif": 38766,
+    "webp": 65172
+   },
+   {
+    "bredd": 780,
+    "hojd": 1040,
+    "avif": 54336,
+    "webp": 91264
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1707,
+    "avif": 85838,
+    "webp": 203618
+   },
+   {
+    "bredd": 1512,
+    "hojd": 2016,
+    "avif": 171048,
+    "webp": 283636
+   }
+  ]
+ },
+ "pergola-foretag-led": {
+  "bredd": 1512,
+  "hojd": 2016,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 853,
+    "avif": 36115,
+    "webp": 64160
+   },
+   {
+    "bredd": 780,
+    "hojd": 1040,
+    "avif": 52534,
+    "webp": 91964
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1707,
+    "avif": 87470,
+    "webp": 227302
+   },
+   {
+    "bredd": 1512,
+    "hojd": 2016,
+    "avif": 184580,
+    "webp": 322908
+   }
+  ]
+ },
+ "pergola-foretag-sida": {
+  "bredd": 1512,
+  "hojd": 2016,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 853,
+    "avif": 42160,
+    "webp": 68992
+   },
+   {
+    "bredd": 780,
+    "hojd": 1040,
+    "avif": 61586,
+    "webp": 101110
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1707,
+    "avif": 84196,
+    "webp": 261062
+   },
+   {
+    "bredd": 1512,
+    "hojd": 2016,
+    "avif": 182058,
+    "webp": 375004
+   }
+  ]
+ },
+ "pergola-foretag-uteplats": {
+  "bredd": 1512,
+  "hojd": 2016,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 853,
+    "avif": 36939,
+    "webp": 63248
+   },
+   {
+    "bredd": 780,
+    "hojd": 1040,
+    "avif": 53016,
+    "webp": 89700
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1707,
+    "avif": 86338,
+    "webp": 208526
+   },
+   {
+    "bredd": 1512,
+    "hojd": 2016,
+    "avif": 177977,
+    "webp": 292320
+   }
+  ]
+ },
+ "pergola-vinter": {
+  "bredd": 1595,
+  "hojd": 2400,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 963,
+    "avif": 34686,
+    "webp": 51560
+   },
+   {
+    "bredd": 780,
+    "hojd": 1174,
+    "avif": 49535,
+    "webp": 71974
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1926,
+    "avif": 85737,
+    "webp": 154230
+   },
+   {
+    "bredd": 1595,
+    "hojd": 2400,
+    "avif": 155815,
+    "webp": 222360
+   }
+  ]
+ },
+ "persienn-sovrum": {
+  "bredd": 1596,
+  "hojd": 2400,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 962,
+    "avif": 17348,
+    "webp": 29318
+   },
+   {
+    "bredd": 780,
+    "hojd": 1173,
+    "avif": 22011,
+    "webp": 37024
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1925,
+    "avif": 41032,
+    "webp": 68406
+   },
+   {
+    "bredd": 1596,
+    "hojd": 2400,
+    "avif": 58183,
+    "webp": 92118
+   }
+  ]
+ },
+ "plisse-altandorr": {
+  "bredd": 1900,
+  "hojd": 2400,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 808,
+    "avif": 20782,
+    "webp": 29786
+   },
+   {
+    "bredd": 780,
+    "hojd": 985,
+    "avif": 28000,
+    "webp": 38970
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1617,
+    "avif": 55772,
+    "webp": 78056
+   },
+   {
+    "bredd": 1900,
+    "hojd": 2400,
+    "avif": 105702,
+    "webp": 141294
+   }
+  ]
+ },
+ "plisse-uterum": {
+  "bredd": 1583,
+  "hojd": 2400,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 970,
+    "avif": 46716,
+    "webp": 83036
+   },
+   {
+    "bredd": 780,
+    "hojd": 1183,
+    "avif": 67517,
+    "webp": 115844
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1941,
+    "avif": 90312,
+    "webp": 256882
+   },
+   {
+    "bredd": 1583,
+    "hojd": 2400,
+    "avif": 181138,
+    "webp": 363104
+   }
+  ]
+ },
+ "rullgardin-vardagsrum": {
+  "bredd": 1593,
+  "hojd": 2400,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 964,
+    "avif": 31442,
+    "webp": 49288
+   },
+   {
+    "bredd": 780,
+    "hojd": 1175,
+    "avif": 45693,
+    "webp": 71682
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1928,
+    "avif": 83024,
+    "webp": 169172
+   },
+   {
+    "bredd": 1593,
+    "hojd": 2400,
+    "avif": 171157,
+    "webp": 240662
+   }
+  ]
+ },
+ "sidomarkis-fasad": {
+  "bredd": 1513,
+  "hojd": 2400,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 1015,
+    "avif": 15961,
+    "webp": 19620
+   },
+   {
+    "bredd": 780,
+    "hojd": 1237,
+    "avif": 22749,
+    "webp": 27288
+   },
+   {
+    "bredd": 1280,
+    "hojd": 2030,
+    "avif": 58632,
+    "webp": 67626
+   },
+   {
+    "bredd": 1513,
+    "hojd": 2400,
+    "avif": 83407,
+    "webp": 93606
+   }
+  ]
+ },
+ "sidomarkis-uteplats": {
+  "bredd": 1590,
+  "hojd": 2400,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 966,
+    "avif": 25565,
+    "webp": 36914
+   },
+   {
+    "bredd": 780,
+    "hojd": 1177,
+    "avif": 33290,
+    "webp": 47102
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1932,
+    "avif": 64551,
+    "webp": 92718
+   },
+   {
+    "bredd": 1590,
+    "hojd": 2400,
+    "avif": 93710,
+    "webp": 133202
+   }
+  ]
+ },
+ "startsida-hero-terrassmarkis": {
+  "bredd": 1601,
+  "hojd": 2400,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 959,
+    "avif": 41194,
+    "webp": 70318
+   },
+   {
+    "bredd": 780,
+    "hojd": 1169,
+    "avif": 58868,
+    "webp": 99434
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1919,
+    "avif": 89469,
+    "webp": 227456
+   },
+   {
+    "bredd": 1601,
+    "hojd": 2400,
+    "avif": 158874,
+    "webp": 328808
+   }
+  ]
+ },
+ "terrassmarkis-altan": {
+  "bredd": 1839,
+  "hojd": 2400,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 835,
+    "avif": 17219,
+    "webp": 26732
+   },
+   {
+    "bredd": 780,
+    "hojd": 1018,
+    "avif": 23005,
+    "webp": 34300
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1670,
+    "avif": 48063,
+    "webp": 71386
+   },
+   {
+    "bredd": 1839,
+    "hojd": 2400,
+    "avif": 101669,
+    "webp": 138804
+   }
+  ]
+ },
+ "terrassmarkis-kassett": {
+  "bredd": 1583,
+  "hojd": 2400,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 970,
+    "avif": 61276,
+    "webp": 108742
+   },
+   {
+    "bredd": 780,
+    "hojd": 1183,
+    "avif": 88236,
+    "webp": 159162
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1941,
+    "avif": 99568,
+    "webp": 375314
+   },
+   {
+    "bredd": 1583,
+    "hojd": 2400,
+    "avif": 163952,
+    "webp": 548882
+   }
+  ]
+ },
+ "terrassmarkis-middag": {
+  "bredd": 1920,
+  "hojd": 2397,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 799,
+    "avif": 29990,
+    "webp": 48240
+   },
+   {
+    "bredd": 780,
+    "hojd": 974,
+    "avif": 43107,
+    "webp": 70410
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1598,
+    "avif": 81532,
+    "webp": 156976
+   },
+   {
+    "bredd": 1920,
+    "hojd": 2397,
+    "avif": 158697,
+    "webp": 274576
+   }
+  ]
+ },
+ "terrassmarkis-uteplats": {
+  "bredd": 1594,
+  "hojd": 2400,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 964,
+    "avif": 30876,
+    "webp": 49800
+   },
+   {
+    "bredd": 780,
+    "hojd": 1174,
+    "avif": 40936,
+    "webp": 65156
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1927,
+    "avif": 83619,
+    "webp": 125714
+   },
+   {
+    "bredd": 1594,
+    "hojd": 2400,
+    "avif": 120613,
+    "webp": 167850
+   }
+  ]
+ },
+ "terrassmarkis-villa": {
+  "bredd": 1597,
+  "hojd": 2400,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 962,
+    "avif": 44380,
+    "webp": 71536
+   },
+   {
+    "bredd": 780,
+    "hojd": 1172,
+    "avif": 62683,
+    "webp": 101598
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1924,
+    "avif": 80690,
+    "webp": 230776
+   },
+   {
+    "bredd": 1597,
+    "hojd": 2400,
+    "avif": 178057,
+    "webp": 336088
+   }
+  ]
+ },
+ "trapersienn-vardagsrum": {
+  "bredd": 1920,
+  "hojd": 1440,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 480,
+    "avif": 12533,
+    "webp": 20654
+   },
+   {
+    "bredd": 780,
+    "hojd": 585,
+    "avif": 18868,
+    "webp": 33088
+   },
+   {
+    "bredd": 1280,
+    "hojd": 960,
+    "avif": 54613,
+    "webp": 92958
+   },
+   {
+    "bredd": 1920,
+    "hojd": 1440,
+    "avif": 132890,
+    "webp": 218232
+   }
+  ]
+ },
+ "vertikalmarkis-fasad": {
+  "bredd": 1222,
+  "hojd": 1528,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 800,
+    "avif": 14983,
+    "webp": 26288
+   },
+   {
+    "bredd": 780,
+    "hojd": 975,
+    "avif": 20565,
+    "webp": 37738
+   },
+   {
+    "bredd": 1222,
+    "hojd": 1528,
+    "avif": 70773,
+    "webp": 134360
+   }
+  ]
+ },
+ "vertikalmarkis-screen": {
+  "bredd": 1224,
+  "hojd": 1528,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 799,
+    "avif": 67486,
+    "webp": 115026
+   },
+   {
+    "bredd": 780,
+    "hojd": 974,
+    "avif": 95550,
+    "webp": 164256
+   },
+   {
+    "bredd": 1224,
+    "hojd": 1528,
+    "avif": 103223,
+    "webp": 376844
+   }
+  ]
+ },
+ "vertikalmarkis-vinter": {
+  "bredd": 1593,
+  "hojd": 2400,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 964,
+    "avif": 33698,
+    "webp": 48970
+   },
+   {
+    "bredd": 780,
+    "hojd": 1175,
+    "avif": 44877,
+    "webp": 65344
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1928,
+    "avif": 88750,
+    "webp": 121502
+   },
+   {
+    "bredd": 1593,
+    "hojd": 2400,
+    "avif": 120052,
+    "webp": 158950
+   }
+  ]
+ },
+ "vertikalmarkis-zip": {
+  "bredd": 1920,
+  "hojd": 2397,
+  "varianter": [
+   {
+    "bredd": 640,
+    "hojd": 799,
+    "avif": 50456,
+    "webp": 90690
+   },
+   {
+    "bredd": 780,
+    "hojd": 974,
+    "avif": 79016,
+    "webp": 141102
+   },
+   {
+    "bredd": 1280,
+    "hojd": 1598,
+    "avif": 86458,
+    "webp": 317086
+   },
+   {
+    "bredd": 1920,
+    "hojd": 2397,
+    "avif": 184294,
+    "webp": 519558
+   }
+  ]
+ }
+}

@@ -19,10 +19,11 @@ const V2 = (sida, t) => varningar.push(`${sida}: ${t}`); // alltid bara varning
 
 if (!existsSync(DIST)) { console.error('dist/ saknas. Kör npm run build först.'); process.exit(1); }
 
+// Verifieringsfiler från Google Search Console (google<hex>.html) är inga sidor
 function htmlFiler(dir) {
   return readdirSync(dir).flatMap(f => {
     const p = join(dir, f);
-    return statSync(p).isDirectory() ? htmlFiler(p) : f.endsWith('.html') ? [p] : [];
+    return statSync(p).isDirectory() ? htmlFiler(p) : f.endsWith('.html') && !/^google[0-9a-f]+\.html$/.test(f) ? [p] : [];
   });
 }
 const filer = htmlFiler(DIST);
